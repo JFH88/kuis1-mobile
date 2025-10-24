@@ -1,0 +1,68 @@
+# ===== Android Studio & IntelliJ =====
+.idea/
+.gradle/
+local.properties
+*.iml
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== Android build outputs =====
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
+*.keystore
+*.jks
+
+# ===== Firebase & Google Services =====
+# These files contain sensitive API keys and project info.
+google-services.json
+GoogleService-Info.plist
+firebase.json
+
+# ===== OS-specific files =====
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+# Linux
+*~
+
+# ===== Gradle Wrapper =====
+# Keep wrapper jar but ignore user-specific caches
+.gradle/
+gradle-app.setting
+gradle.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Signing Keys =====
+*.keystore
+*.jks
+key.properties
+
+# ===== Logs & Temp Files =====
+*.log
+*.tmp
+*.temp
+
+# ===== Jetpack Compose Preview Cache =====
+**/compose-preview-cache/**
+
+# ===== NDK & CMake =====
+obj/
+*.so
+*.o
+*.a
+
+# ===== Kotlin Compiler Cache =====
+.kotlinc/
+
+# ===== Firebase Emulator Local Data =====
+firebase-debug.log
+.firebaserc
+.firebase/
